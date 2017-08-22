@@ -13,10 +13,9 @@ Welcome to the spot-framework development wiki!
 ## Serialization
 ## REST endpoints
 
-
 # Technical implementation
 ## Build process
 ## Spring dependency injection
 ## Maven archtypes
 
-
+# Examples
